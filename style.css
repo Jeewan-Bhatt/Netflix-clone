@@ -1,0 +1,508 @@
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('Assets/netflixfonts/NetflixSans-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('Assets/netflixfonts/NetflixSans-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('Assets/netflixfonts/NetflixSans-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Netflix Sans';
+    src: url('Assets/netflixfonts/NetflixSans-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+body {
+    width: 100vw;
+    margin: auto;
+    padding: 0;
+    background-color: black;
+    font-family: Netflix Sans, sans-serif;
+}
+
+.main {
+    padding: 0;
+    margin: 0;
+    height: 765px;
+    width: 100vw;
+    background-image: url(Assets/images/bg.jpg);
+    background-repeat: no-repeat;
+}
+
+.opacity {
+    height: 765px;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.69);
+}
+
+.navlist {
+    width: 79vw;
+    padding: 28px 0px 0px 1px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 148px;
+    height: 40px;
+}
+
+.logopath {
+    fill: rgba(255, 0, 0, 1);
+}
+
+.button {
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: red;
+}
+
+.signin {
+    width: 76.9px;
+    height: 32px;
+}
+
+.section {
+    width: 100vw;
+    height: 2px;
+    background: linear-gradient(to right, rgb(235, 22, 182), rgb(255, 0, 0), rgb(218, 14, 240));
+}
+
+.content {
+    text-align: center;
+    padding: auto;
+    margin: 130px auto 0px;
+    color: aliceblue;
+}
+
+.content .main-heading {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 16px;
+    width: 588px;
+    height: 140px;
+    font-size: 56px;
+    font-weight: 700;
+}
+
+.content .after-main1 {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 32px;
+    width: 588px;
+    height: 25.5px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.content .after-main2 {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+    width: 588px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.input-email-getstarted {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.content .email-input {
+    font-size: 16px;
+    text-align: start;
+    background: none;
+    border: 1.5px solid rgba(128, 128, 128, 0.589);
+    border-radius: 4px;
+    width: 334.75px;
+    height: 24px;
+    padding: 24px 16px 8px;
+}
+
+input::placeholder {
+    transform: translateY(-7px);
+    color: rgb(182, 182, 182);
+}
+
+.Getstarted {
+    height: 56px;
+    width: 213.24px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.heading2 {
+    color: white;
+    margin: 40px 0px 0px 160px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Wrapper holds both scrolling grid and the fixed button */
+.scroll-container-wrapper {
+
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    /* Prevent horizontal overflow */
+}
+
+/* The scrollable grid row */
+.scroll-row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 180px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding: 16px;
+    scrollbar-width: none;
+    /* Firefox */
+    margin: 0px 170px 0px 170px;
+}
+
+.scroll-row::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+/* Item style inside the grid */
+.item {
+    background-color: #222;
+    color: rgb(0, 0, 0);
+    height: 252px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    border-radius: 8px;
+    scroll-snap-align: start;
+}
+
+.trending-img {
+    height: 252px;
+    width: 180px;
+    border-radius: 8px;
+}
+
+/* Fixed "Show More" button on the right */
+.scroll-next {
+    position: absolute;
+    right: 139px;
+    top: 180px;
+    bottom: 0;
+    width: 20px;
+    height: 120px;
+    background: #262424;
+    color: white;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1;
+    opacity: 0.9;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+button svg {
+    vertical-align: middle;
+}
+
+.reasons {
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    display: flex;
+    height: 333px;
+    width: 1145px;
+}
+
+.box {
+    width: 265.25px;
+    height: 295px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgb(32, 32, 58) 30%, rgb(55, 2, 2)150%);
+    position: relative;
+}
+
+.heading3 {
+    width: 238.25px;
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 20px auto;
+}
+
+.h3-para {
+    width: 238.25px;
+    color: #FFFFFFB3;
+    font-size: 16px;
+    font-weight: 100;
+    margin: 20px auto;
+}
+
+.box-svg {
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    right: 80px;
+    top: 210px;
+}
+
+.FAQ-box {
+    width: 1145px;
+    margin: auto;
+    padding: 10px 0px;
+    box-sizing: border-box;
+}
+
+.FAQ {
+    /* height: 84px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    margin: 5px 10px;
+    padding: 25px;
+    background-color: rgb(45 45 45);
+    color: white;
+    border-radius: 3px;
+    /* box-sizing: border-box; */
+}
+
+.last {
+    margin-top: 40px;
+}
+
+.last .after-main2 {
+    margin: auto;
+    padding: 16px;
+    width: 588px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+}
+
+.last .email-input {
+    position: relative;
+    box-sizing: border-box;
+    font-size: 16px;
+    text-align: start;
+    background: none;
+    border: 1.5px solid rgba(128, 128, 128, 0.589);
+    border-radius: 4px;
+    width: 561.76px;
+    height: 59px;
+}
+
+.last .email-input::placeholder {
+    position: absolute;
+    left: 30px;
+    top: 29.4px;
+}
+
+.footer {
+    height: 469px;
+    width: 1129px;
+    margin: 40px auto;
+    padding-bottom: 100px;
+}
+
+.footer-contents {
+    margin-top: 40px;
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.footer-a {
+    font-size: 14px;
+    color: #FFFFFFB3;
+    margin: 12px 0 0 12px;
+}
+
+.button-select {
+    margin-top: 40px;
+    /* padding: 2px; */
+    background: none;
+    /* background-color: none; */
+    /* color: white; */
+    /* border-radius: 5px; */
+    /* border: 2px solid white; */
+    border: none;
+}
+
+.select {
+    width:124px;
+    height: 32px;
+    margin: 0px;
+    padding: auto;
+    background: none;
+    background-color: none;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid grey;
+    text-align: center;
+}
+
+.NNep{
+    margin-top: 40px;
+}
+
+.copy{
+    font-size: 13px;
+}
+
+.NNep a{
+    color: rgb(68, 142, 244);
+}
+
+
+/* Now making this responsive */
+
+/* ======= RESPONSIVE STYLES ======= */
+@media (max-width: 600px) {
+  .main {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+    .navlist {
+        width: 90vw;
+        padding: 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content .main-heading,
+    .content .after-main1,
+    .content .after-main2,
+    .last .after-main2 {
+        width: 90%;
+        font-size: clamp(24px, 5vw, 40px);
+        height: auto;
+    }
+
+    .input-email-getstarted {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .email-input,
+    .last .email-input {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .Getstarted {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .reasons {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .box {
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .heading2 {
+        margin-left: 20px;
+        font-size: 20px;
+    }
+
+    .scroll-row {
+        margin: 0 20px;
+        gap: 12px;
+        grid-auto-columns: 140px;
+    }
+
+    .trending-img {
+        width: 140px;
+        height: 200px;
+    }
+
+    .scroll-next {
+        display: none; /* hide on small screens */
+    }
+
+    .FAQ-box {
+        width: 90%;
+    }
+
+    .FAQ {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .footer-contents {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .logo {
+        width: 100px;
+        height: auto;
+    }
+
+    .content .main-heading {
+        font-size: 30px;
+    }
+
+    .Getstarted {
+        font-size: 18px;
+    }
+
+    .select {
+        width: 100px;
+    }
+}
+
